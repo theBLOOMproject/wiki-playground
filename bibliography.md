@@ -111,6 +111,7 @@ Every external source linked from the Learning Center pages (`content/pages/`), 
 
 - ACLU of Northern California. “How the Fight to Stop Oakland’s Domain Awareness Center Laid the Groundwork for the Oakland Privacy Commission.” https://www.aclunc.org/blog/how-fight-stop-oaklands-domain-awareness-center-laid-groundwork-oakland-privacy-commission. *Cited on: Oakland Privacy Commission.*
 - Economic Development for Central Oregon (EDCO). “About EDCO.” https://www.edcoinfo.com/about-edco. *Cited on: More on public engagement.*
+- Participedia. Home page. https://participedia.net/. *Cited on: Lessons from other places.*
 - Policing Project (NYU School of Law). “Oakland Prioritizes Front-End Accountability on Privacy and Surveillance.” May 17, 2019. https://www.policingproject.org/news-main/2019/5/17/oakland-prioritizes-front-end-accountability-on-privacy-and-surveillance. *Cited on: Oakland Privacy Commission.*
 
 ## Working documents
